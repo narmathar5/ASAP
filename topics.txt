@@ -1,0 +1,73 @@
+- TOPICSS: 
+- ORM 
+
+
+FUNCTIONS LIST : 
+- authentiction : login and logout 
+- is logged in function 
+- function to initialiase a DB in asap project 
+- fucntion to check db sanity
+- function to create a table in the db 
+- funtion to randombly generate value and insert into the DB
+- CRUD operations for DB from nother funtion
+
+
+- Moving all the files into a structure like this 
+
+asap : 
+- main,py
+- db.py 
+- functins.py 
+- assets
+    - images 
+    - fonts 
+
+
+sample UI from REACT. : 
+- connecr that react app to this fast api 
+o show te response from the fast api in reacr app 
+
+
+
+
+
+TESTING : 
+- react testing 
+- pytong testing 
+
+
+
+
+
+# TODO :
+# login route
+# logout route
+
+# each  function shold check if the user who is accessing this API, is he logged in ?
+# is_logged_in() -> Ready
+
+
+# list of functions : 
+
+
+# get values from post request 
+# process the values 
+# return based on a logic
+
+
+# connect to a running database 
+# retreieve some values
+# format the values and send response 
+
+
+#Learn : 
+#- ORM 
+
+- Library :
+SQLAlchemy
+
+https://medium.com/@haataa/orm-for-python-sqlalchemy-101-with-code-example-60868e65b0c
+
+
+
+SWAGGER 
